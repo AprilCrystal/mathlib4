@@ -237,3 +237,6 @@
     build: make.yml
     release-tag: create-release.yml
     update: upgrade.yml
+- github: https://github.com/AprilCrystal/positive-interpolation-lean
+  default_branch: main
+  name: Positive Hermite Interpolation
